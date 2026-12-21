@@ -10,7 +10,7 @@ class Main {
         System.out.println("enter your choice:"+choice);
         switch(choice){
             case 1:
-                System.out.println("enter side:");
+                System.out.println("enter side:");//we can remove this if we want..by using int side we can enter the valuess.
                 int side=sc.nextInt();
                 System.out.println("area ="+side * side);
                 break;
